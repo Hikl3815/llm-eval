@@ -1,0 +1,5 @@
+__pycache__/
+/run.json
+/baseline.json
+/selection.json
+*.gguf
