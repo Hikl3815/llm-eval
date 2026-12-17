@@ -44,10 +44,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--hub", type=Path, default=Path("../knowledgehub"))
     parser.add_argument("--out", type=Path, default=Path("run.json"))
+    parser.add_argument("--mode", choices=["generate", "extract"], default="extract")
     args = parser.parse_args()
     sys.path.insert(0, str(args.hub.resolve()))
     from gateway_client import Index, ask, chat
     cases = json.loads(Path(__file__).with_name("cases.json").read_text(encoding="utf-8"))
+    if args.mode == "extract":
+        from extractive import select as ask
     report = evaluate(cases, Index(args.hub / "notes"), ask, chat)
+    report["mode"] = args.mode
     args.out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(report["summary"])
