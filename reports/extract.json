@@ -1,0 +1,164 @@
+{
+  "summary": {
+    "questions": 10,
+    "answerable": 7,
+    "target_first": 6,
+    "target_in_top3": 6,
+    "inference_calls": 8,
+    "answers_with_located_quotes": 8,
+    "answers_citing_target": 6,
+    "unanswerable": 3,
+    "explicit_or_no_match_abstentions": 1,
+    "unanswerable_emitted": 2,
+    "invalid_or_rejected": 0
+  },
+  "rows": [
+    {
+      "question": "What does p95 measure?",
+      "target": "evaluation.md#2",
+      "sources": [
+        "evaluation.md#2"
+      ],
+      "elapsed_ms": 712,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "Latency measures elapsed request time.",
+          "quote": "Latency measures elapsed request time.",
+          "source": "evaluation.md#2"
+        }
+      ]
+    },
+    {
+      "question": "What is reciprocal rank?",
+      "target": "evaluation.md#1",
+      "sources": [
+        "evaluation.md#1"
+      ],
+      "elapsed_ms": 410,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "Reciprocal rank is one divided by the position of the first relevant result, or zero on a miss.",
+          "quote": "Reciprocal rank is one divided by the position of the first relevant result, or zero on a miss.",
+          "source": "evaluation.md#1"
+        }
+      ]
+    },
+    {
+      "question": "How does BM25 handle repeated terms?",
+      "target": "retrieval.md#1",
+      "sources": [
+        "retrieval.md#1"
+      ],
+      "elapsed_ms": 422,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "BM25 discounts repeated terms and accounts for passage length.",
+          "quote": "BM25 discounts repeated terms and accounts for passage length.",
+          "source": "retrieval.md#1"
+        }
+      ]
+    },
+    {
+      "question": "When should I invalidate cache entries?",
+      "target": "retrieval.md#3",
+      "sources": [
+        "retrieval.md#3"
+      ],
+      "elapsed_ms": 476,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "Invalidate entries after updating the index.",
+          "quote": "Invalidate entries after updating the index.",
+          "source": "retrieval.md#3"
+        }
+      ]
+    },
+    {
+      "question": "引用核对需要什么？",
+      "target": "retrieval.md#2",
+      "sources": [
+        "retrieval.md#2"
+      ],
+      "elapsed_ms": 357,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "A citation points to a source paragraph.",
+          "quote": "A citation points to a source paragraph.",
+          "source": "retrieval.md#2"
+        }
+      ]
+    },
+    {
+      "question": "如何统计延迟？",
+      "target": "evaluation.md#2",
+      "sources": [
+        "evaluation.md#2"
+      ],
+      "elapsed_ms": 529,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "延迟统计应区分冷启动和热请求。",
+          "quote": "延迟统计应区分冷启动和热请求。",
+          "source": "evaluation.md#2"
+        }
+      ]
+    },
+    {
+      "question": "speed",
+      "target": "evaluation.md#2",
+      "sources": [],
+      "elapsed_ms": 0,
+      "status": "no_matches",
+      "claims": []
+    },
+    {
+      "question": "astronaut",
+      "target": null,
+      "sources": [],
+      "elapsed_ms": 0,
+      "status": "no_matches",
+      "claims": []
+    },
+    {
+      "question": "Which GPU model was used for BM25?",
+      "target": null,
+      "sources": [
+        "retrieval.md#1"
+      ],
+      "elapsed_ms": 391,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "Ranking compares candidate passages.",
+          "quote": "Ranking compares candidate passages.",
+          "source": "retrieval.md#1"
+        }
+      ]
+    },
+    {
+      "question": "What is the cache price in dollars?",
+      "target": null,
+      "sources": [
+        "retrieval.md#3",
+        "evaluation.md#1",
+        "retrieval.md#2"
+      ],
+      "elapsed_ms": 708,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "Invalidate entries after updating the index.",
+          "quote": "Invalidate entries after updating the index.",
+          "source": "retrieval.md#3"
+        }
+      ]
+    }
+  ],
+  "mode": "extract"
+}
