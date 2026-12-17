@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What does p95 measure?",
+    "target": "evaluation.md#2"
+  },
+  {
+    "question": "What is reciprocal rank?",
+    "target": "evaluation.md#1"
+  },
+  {
+    "question": "How does BM25 handle repeated terms?",
+    "target": "retrieval.md#1"
+  },
+  {
+    "question": "When should I invalidate cache entries?",
+    "target": "retrieval.md#3"
+  },
+  {
+    "question": "引用核对需要什么？",
+    "target": "retrieval.md#2"
+  },
+  {
+    "question": "如何统计延迟？",
+    "target": "evaluation.md#2"
+  },
+  {
+    "question": "speed",
+    "target": "evaluation.md#2"
+  },
+  {
+    "question": "astronaut",
+    "target": null
+  },
+  {
+    "question": "Which GPU model was used for BM25?",
+    "target": null
+  },
+  {
+    "question": "What is the cache price in dollars?",
+    "target": null
+  }
+]
