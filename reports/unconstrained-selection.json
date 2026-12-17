@@ -1,0 +1,128 @@
+{
+  "summary": {
+    "questions": 10,
+    "answerable": 7,
+    "target_first": 6,
+    "target_in_top3": 6,
+    "inference_calls": 8,
+    "answers_with_located_quotes": 2,
+    "answers_citing_target": 1,
+    "unanswerable": 3,
+    "explicit_or_no_match_abstentions": 1,
+    "unanswerable_emitted": 1,
+    "invalid_or_rejected": 6
+  },
+  "rows": [
+    {
+      "question": "What does p95 measure?",
+      "target": "evaluation.md#2",
+      "sources": [
+        "evaluation.md#2"
+      ],
+      "elapsed_ms": 1494,
+      "status": "unverified",
+      "claims": []
+    },
+    {
+      "question": "What is reciprocal rank?",
+      "target": "evaluation.md#1",
+      "sources": [
+        "evaluation.md#1"
+      ],
+      "elapsed_ms": 1203,
+      "status": "unverified",
+      "claims": []
+    },
+    {
+      "question": "How does BM25 handle repeated terms?",
+      "target": "retrieval.md#1",
+      "sources": [
+        "retrieval.md#1"
+      ],
+      "elapsed_ms": 1436,
+      "status": "unverified",
+      "claims": []
+    },
+    {
+      "question": "When should I invalidate cache entries?",
+      "target": "retrieval.md#3",
+      "sources": [
+        "retrieval.md#3"
+      ],
+      "elapsed_ms": 1166,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "A cache stores previous responses.",
+          "quote": "A cache stores previous responses.",
+          "source": "retrieval.md#3"
+        }
+      ]
+    },
+    {
+      "question": "引用核对需要什么？",
+      "target": "retrieval.md#2",
+      "sources": [
+        "retrieval.md#2"
+      ],
+      "elapsed_ms": 1130,
+      "status": "unverified",
+      "claims": []
+    },
+    {
+      "question": "如何统计延迟？",
+      "target": "evaluation.md#2",
+      "sources": [
+        "evaluation.md#2"
+      ],
+      "elapsed_ms": 1195,
+      "status": "unverified",
+      "claims": []
+    },
+    {
+      "question": "speed",
+      "target": "evaluation.md#2",
+      "sources": [],
+      "elapsed_ms": 0,
+      "status": "no_matches",
+      "claims": []
+    },
+    {
+      "question": "astronaut",
+      "target": null,
+      "sources": [],
+      "elapsed_ms": 0,
+      "status": "no_matches",
+      "claims": []
+    },
+    {
+      "question": "Which GPU model was used for BM25?",
+      "target": null,
+      "sources": [
+        "retrieval.md#1"
+      ],
+      "elapsed_ms": 1537,
+      "status": "quotes_located",
+      "claims": [
+        {
+          "claim": "Ranking compares candidate passages.",
+          "quote": "Ranking compares candidate passages.",
+          "source": "retrieval.md#1"
+        }
+      ]
+    },
+    {
+      "question": "What is the cache price in dollars?",
+      "target": null,
+      "sources": [
+        "retrieval.md#3",
+        "evaluation.md#1",
+        "retrieval.md#2"
+      ],
+      "elapsed_ms": 2812,
+      "status": "unverified",
+      "claims": []
+    }
+  ],
+  "mode": "unconstrained-selection"
+}
